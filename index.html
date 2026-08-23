@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Só Um Minutinho do Seu Tempo ❤️</title>
+
+    <!-- fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- fonts -->
+
+    <!-- CSS -->
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/layout.css">
+        
+    <!-- CSS -->
+</head>
+<body>
+    <!-- background da pagina -->
+    <div class="video-heart">
+        <video autoplay muted loop playinline src="img/Hearts_Background_Loop.mp4"></video>
+    </div><!-- video-heart -->
+
+    <!-- melhor leitura do forms -->
+    <div class="video-heart-black"></div>
+
+    <!-- criação do forms com imagens -->
+    <div class="container">
+        <div class="wraper">
+            <div class="form">
+                <form action="" class="question ativo">
+                    <div class="wraper-form">
+                        <img src="img/cat-mãos.gif" alt="gif gato com as mãos em seu rosto" class="gif">
+                        <h3>Vamos começar nosso quiz?</h3>
+                        <div class="wraper-buttons">
+                            <input type="button" class="btn" value="Sim" onclick="next(this)">
+                        </div><!--wraper-buttons-->
+                    </div><!--wraper-form-->
+                </form><!--question-0-->
+                <form action="" class="question">
+                    <div class="wraper-form">
+                        <h3>Quer namorar comigo Juliana?</h3>
+                        <div class="wraper-buttons">
+                            <input type="button" class="btn" value="Sim" onclick="next(this)">
+                            <input type="button" class="btn" id="btn-nao" value="Não">
+                        </div><!--wraper-buttons-->
+                    </div><!--wraper-form-->
+                </form><!--question-1-->
+            </div> <!-- form -->
+        </div><!-- wraper -->     
+    </div> <!-- container -->
+    <script src="javascript/script-form.js"></script>
+</body>
+</html>

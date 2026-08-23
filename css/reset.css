@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: #F1E9FF;
+}
+
+html, body {
+    height: 100%;
+}
+
+.container {    
+    max-width: 1280px;
+    margin: 0 auto;
+}
