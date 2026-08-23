@@ -15,6 +15,7 @@
     <!-- CSS -->
         <link rel="stylesheet" href="css/reset.css">
         <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/input-style.css">
         
     <!-- CSS -->
 </head>
@@ -31,10 +32,10 @@
     <div class="container">
         <div class="wraper">
             <div class="form">
-                <form action="" class="question ativo">
+                <form action="" class="question">
                     <div class="wraper-form">
                         <img src="img/cat-mãos.gif" alt="gif gato com as mãos em seu rosto" class="gif">
-                        <h3>Vamos começar nosso quiz?</h3>
+                        <h3>Vamos começar meu amor?</h3>
                         <div class="wraper-buttons">
                             <input type="button" class="btn" value="Sim" onclick="next(this)">
                         </div><!--wraper-buttons-->
@@ -49,12 +50,46 @@
                         </div><!--wraper-buttons-->
                     </div><!--wraper-form-->
                 </form><!--question-1-->
-                <form action="" class="question">
+                <form action="" class="question ativo">
                     <div class="wraper-form">
-                        <h3>Quer namorar comigo Juliana?</h3>
+                        <h3>Primeiro encontro oficial</h3>
+                        <h4>Se a gente pudesse sair amanhã, qual seria o rolê?</h4>
                         <div class="wraper-buttons">
-                            <input type="button" class="btn" value="Sim ❤️" onclick="next(this)">
-                            <input type="button" class="btn" id="btn-nao" value="Não 🥺">
+                            <div class="wraper-input">
+                                <img src="img/Jantar em um restaurante.jpg" alt="">
+                                <div class="checkbox-wrapper-10">
+                                    <input class="tgl tgl-flip" id="re1" type="radio" name="Primeiro encontro oficial" id="btn-one"/>
+                                    <label class="tgl-btn" data-tg-off="Nope" data-tg-on="Yeah!" for="re1"></label>
+                                </div>
+                            </div><!--wraper-input-->
+                            <div class="wraper-input">
+                                <img src="img/Cinema + comida depois.jpg" alt="">
+                                <div class="checkbox-wrapper-10">
+                                    <input class="tgl tgl-flip" id="re2" type="radio" name="Primeiro encontro oficial" id="btn-one"/>
+                                    <label class="tgl-btn" data-tg-off="Nope" data-tg-on="Yeah!" for="re2"></label>
+                                </div>
+                            </div><!--wraper-input-->
+                            <div class="wraper-input">
+                                <img src="img/Ver o por do sol.jpg" alt="">
+                                <div class="checkbox-wrapper-10">
+                                    <input class="tgl tgl-flip" id="re3" type="radio" name="Primeiro encontro oficial" id="btn-one"/>
+                                    <label class="tgl-btn" data-tg-off="Nope" data-tg-on="Yeah!" for="re3"></label>
+                                </div>
+                            </div><!--wraper-input-->
+                            <div class="wraper-input">
+                                <img src="img/Café e conversa até perder a hora.jpg" alt="">
+                                <div class="checkbox-wrapper-10">
+                                    <input class="tgl tgl-flip" id="re4" type="radio" name="Primeiro encontro oficial" id="btn-one"/>
+                                    <label class="tgl-btn" data-tg-off="Nope" data-tg-on="Yeah!" for="re4"></label>
+                                </div>
+                            </div><!--wraper-input-->
+                            <div class="wraper-input">
+                                <img src="img/Fazer alguma coisa diferente.png" alt="">
+                                <div class="checkbox-wrapper-10">
+                                    <input class="tgl tgl-flip" id="re5" type="radio" name="Primeiro encontro oficial" id="btn-one"/>
+                                    <label class="tgl-btn" data-tg-off="Nope" data-tg-on="Yeah!" for="re5"></label>
+                                </div>
+                            </div><!--wraper-input-->
                         </div><!--wraper-buttons-->
                     </div><!--wraper-form-->
                 </form><!--question-1-->
